@@ -1,0 +1,32 @@
+{
+  "name": "comic-cultivation-backend",
+  "version": "1.0.0",
+  "description": "Backend Node.js + Express cho đồ án truyện tranh + tu luyện + AFK + guild + VIP",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "lint": "echo 'No lint configured'",
+    "check-db": "node src/scripts/checkDb.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "mysql2": "^3.11.3",
+    "nanoid": "^5.0.7",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "overrides": {
+    "qs": "6.16.1"
+  }
+}
